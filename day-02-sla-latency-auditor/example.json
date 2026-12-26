@@ -1,0 +1,1 @@
+{"requests":[{"endpoint":"/checkout","latency_ms":240,"status":200},{"endpoint":"/checkout","latency_ms":580,"status":503},{"endpoint":"/health","latency_ms":8,"status":200}],"latency_limit_ms":300,"availability_target":0.99}

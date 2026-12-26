@@ -1,0 +1,1 @@
+{"records":[{"site":"office-a","region":"grid-x","kwh":1250},{"site":"office-b","region":"grid-y","kwh":800}],"factors":{"grid-x":0.35,"grid-y":0.48},"budget_kg":750}

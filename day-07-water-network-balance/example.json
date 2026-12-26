@@ -1,0 +1,1 @@
+{"zones":[{"zone":"north","inflow_m3":2500,"billed_m3":2020,"authorized_unbilled_m3":60,"storage_change_m3":100},{"zone":"south","inflow_m3":1000,"billed_m3":970,"authorized_unbilled_m3":20,"storage_change_m3":5}],"tolerance_m3":25}

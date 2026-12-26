@@ -1,0 +1,1 @@
+{"old":{"event_id":{"type":"str","required":true},"amount":{"type":"float","required":true}},"new":{"event_id":{"type":"str","required":true},"amount":{"type":"float","required":false},"currency":{"type":"str","required":false}}}
