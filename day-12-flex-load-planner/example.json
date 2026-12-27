@@ -1,0 +1,16 @@
+{
+  "slot_minutes": 30,
+  "grid_cap_w": 1900,
+  "slots": [
+    {"baseline_w": 700, "solar_w": 0, "price_cents_per_kwh": 18},
+    {"baseline_w": 700, "solar_w": 200, "price_cents_per_kwh": 18},
+    {"baseline_w": 700, "solar_w": 1300, "price_cents_per_kwh": 32},
+    {"baseline_w": 700, "solar_w": 1600, "price_cents_per_kwh": 32},
+    {"baseline_w": 700, "solar_w": 700, "price_cents_per_kwh": 36},
+    {"baseline_w": 700, "solar_w": 0, "price_cents_per_kwh": 36}
+  ],
+  "jobs": [
+    {"id": "water_heater", "power_w": 1200, "duration_slots": 2, "earliest_slot": 0, "end_before_slot": 6},
+    {"id": "pump", "power_w": 600, "duration_slots": 1, "earliest_slot": 1, "end_before_slot": 5}
+  ]
+}
