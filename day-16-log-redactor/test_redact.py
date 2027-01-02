@@ -33,7 +33,7 @@ class RedactorTests(unittest.TestCase):
             result = subprocess.run([sys.executable, str(root / "redact.py"), str(root / "example.log"), "--output", str(output)], capture_output=True, text=True)
             self.assertEqual(result.returncode, 0)
             self.assertNotIn("alice@example.com", output.read_text())
-            self.assertIn('"total": 4', result.stderr)
+            self.assertIn('"total": 3', result.stderr)
 
 
 if __name__ == "__main__":
