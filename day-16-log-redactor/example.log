@@ -1,0 +1,4 @@
+2027-01-02T09:00 request from demo.user@sample.test src=DEMO_IP
+2027-01-02T09:01 Authorization: Bearer DEMO_TOKEN
+2027-01-02T09:02 api_key=DEMO_KEY result=ok
+
